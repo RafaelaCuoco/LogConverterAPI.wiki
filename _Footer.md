@@ -1,5 +1,3 @@
----
-
 ## **Rodapé**
 
 📚 **Documentação Oficial**: [LogConverterAPI Docs](https://github.com/RafaelaCuoco/LogConverterAPI/wiki)
