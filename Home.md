@@ -16,8 +16,6 @@ Bem-vindo à Wiki oficial do **LogConverterAPI** ! Aqui você encontrará toda a
 5.  [Uso da API](#uso-da-api)
 6.  [Exemplos](#exemplos)
 7.  [Testes](#testes)
-8.  [Contribuição](#contribuição)
-9.  [Licença](#licença)
 
 * * *
 
@@ -225,38 +223,3 @@ Os testes cobrem os principais cenários, como validação de entradas, transfor
 
 * * *
 
-**Contribuição**
-----------------
-
-Contribuições são bem-vindas! Para contribuir com o projeto:
-
-1.  Faça um fork do repositório.
-2.  Crie uma branch para sua feature ou correção:
-
-**bash**
-
-   ```bash  
-    git checkout \-b feature/nome-da-feature
-   ```
-3.  Envie um pull request com suas alterações.
-
-Certifique-se de seguir as diretrizes de código e adicionar testes para novas funcionalidades.
-
-* * *
-
-**Licença**
------------
-
-Este projeto está licenciado sob a **MIT License** . Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
-
-* * *
-
-**Contato**
------------
-
-Se tiver dúvidas ou sugestões, entre em contato:
-
-*   **Email** : [rafaela.cuoco@gmail.com](mailto:rafaela.cuoco@gmail.com)
-*   **GitHub** : [@RafaelaCuoco](https://github.com/RafaelaCuoco)
-
-* * *
