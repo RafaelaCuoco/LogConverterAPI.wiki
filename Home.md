@@ -219,7 +219,5 @@ Para executar os testes unitários:
    dotnet test
    ``` 
 
-Os testes cobrem os principais cenários, como validação de entradas, transformação de logs e comportamento do controlador.
-
-* * *
-
+Os testes cobrem os principais cenários, como validação de entradas, 
+transformação de logs e comportamento do controlador.
